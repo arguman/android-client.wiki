@@ -30,6 +30,9 @@
 + Profil Görüntüleme
     + Kendi Profili
     + Diğer Kullanıcıların Profilleri
++ Kullanıcı Takip Edebilme
++ Kullanıcı Takibi Bırakabilme
++ Oturum Sonlandırma
 + Profil Güncelleme
 + Geri Bildirim Gönderme
 + Hakkında Kısmını Görüntüleme
