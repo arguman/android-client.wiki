@@ -37,4 +37,5 @@
 + Geri Bildirim Gönderme
 + Hakkında Kısmını Görüntüleme
 + Bildirimlerini Görüntüleme
++ Push Notification ile Bildirim Alma
 + Kullanım Koşullarını Görüntüleme
