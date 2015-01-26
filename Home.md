@@ -1,2 +1,3 @@
 Argüman Android Wiki  
-_burası hep döküman olacak_
+
+[Argüman: Özellikler](https://github.com/arguman/android-client/wiki/%C3%96zellikler)
