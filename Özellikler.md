@@ -9,7 +9,8 @@
     + İstatistikler
 + Argümanlar İçerisinde Arama Yapabilme
 + Argüman Yaratma
-+ Argüman ve Alt Önermelerini Görüntüleme  
++ Argüman ve Alt Önermelerini Görüntüleme
++ Argümanı Paylaşabilme
 
 ### Önerme
 
@@ -30,3 +31,7 @@
     + Kendi Profili
     + Diğer Kullanıcıların Profilleri
 + Profil Güncelleme
++ Geri Bildirim Gönderme
++ Hakkında Kısmını Görüntüleme
++ Bildirimlerini Görüntüleme
++ Kullanım Koşullarını Görüntüleme
