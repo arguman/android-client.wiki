@@ -9,12 +9,12 @@
     + İstatistikler
 + Argümanlar İçerisinde Arama Yapabilme
 + Argüman Yaratma
-+ Argüman ve Alt Önermelerini Görüntüleme
++ Argüman ve Alt Önermelerini Görüntüleme  
 ### Önerme
 + Önerme'ye Önerme Gönderme
 + Argüman'a Önerme Ekleme
 + Önerme Destekleme
-+ Safsata Bildirme
++ Safsata Bildirme  
 ### Kullanıcı
 + Kullanıcı Girişi
     + Twitter ile
